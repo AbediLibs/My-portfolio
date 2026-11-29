@@ -218,7 +218,7 @@ function openWhatsApp(form, kind, statusElement) {
   const values = readForm(form);
   if (!validateForm(form, values, statusElement)) return;
   const message = buildMessage(values, kind);
-  const phone = "989050043902";
+  const phone = "989112869627";
   const url = "https://wa.me/" + phone + "?text=" + encodeURIComponent(message);
   if (statusElement) statusElement.textContent = t("whatsappReady");
   window.location.assign(url);
